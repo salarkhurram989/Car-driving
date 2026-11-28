@@ -1,0 +1,3 @@
+# Car-driving Upgrade Directive
+
+Act as a senior driving-game engineer. Inspect existing game systems and preserve current modes/features. Improve vehicle handling and physics, camera, traffic spawning and AI, collisions/feedback, challenge goals, rewards, vehicle choices/upgrades, weather, lighting, sound and progression. Fix touch/keyboard input, pause/restart, menus, resize and save-state issues. Add genuinely playable missing systems only. Optimize for mobile and older computers using adaptive graphics and efficient rendering. Preserve saved progress; validate syntax and main gameplay flows, and report tests honestly. Implement real upgrades, never a placeholder demo.
